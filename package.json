@@ -1,0 +1,25 @@
+{
+  "name": "one-page",
+  "version": "1.0.0",
+  "description": "",
+  "main": "one.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node one.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shmuel-marantz/1page.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/shmuel-marantz/1page/issues"
+  },
+  "homepage": "https://github.com/shmuel-marantz/1page#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
